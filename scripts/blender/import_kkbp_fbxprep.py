@@ -15,8 +15,8 @@ parser.add_argument('out_blend', type=Path)
 parser.add_argument('report_path', type=Path)
 parser.add_argument('atlas_mode', nargs='?', default='atlas')
 parser.add_argument('--sfw', action='store_true', default=False, help='Explicitly enable KKBP SFW mesh cuts (not default; normally leave off)')
-parser.add_argument('--body-mask', choices=('shown', 'none', 'every'), default='shown',
-                    help='Export Prep body mask mode (default: shown)')
+parser.add_argument('--body-mask', choices=('shown', 'none', 'every'), default='none',
+                    help='Export Prep body mask mode (default: none; shown/every can make the skin transparent in MHW)')
 args = parser.parse_args(sys.argv[sys.argv.index('--') + 1:])
 bundle, out_blend, report_path, atlas_mode = args.bundle, args.out_blend, args.report_path, args.atlas_mode
 if out_blend.exists():

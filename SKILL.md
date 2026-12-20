@@ -9,7 +9,7 @@ description: >-
 license: GPL-3.0-or-later (scripts); CC BY-SA 4.0 (documents) - see LICENSE and NOTICE.md
 compatibility: Windows 10/11 x64; Blender 4.5.x LTS + MHW Model Editor (tested 4.5.14 + 0.12); Blender 5.2.x + KKBP with Pillow and Rigify (tested 5.2.6 + KKBP 2026.12.15; exporter DLL and add-on must be the same version); Koikatsu with BepInEx 5 + KKAPI; MHWNoChunk 3.x + Oodle DLL run from Windows PowerShell 5.1; Python 3.10+ with Pillow and numpy; a legal copy of Monster Hunter World (Iceborne). Setup details in references/00.
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
   language: zh-CN
 ---
 
