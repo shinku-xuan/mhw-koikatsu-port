@@ -1,0 +1,16 @@
+{
+ "number": "067",
+ "parts_dir": "<p5_export_parts.py 的输出目录>",
+ "mrl3": "<最终 mrl3>",
+ "body_ctc": "<阶段 4/7b 的 body.ctc>",
+ "body_ccl": "<阶段 4/7b 的 body.ccl>",
+ "ev_dir": "<mk_ev_files.py 的输出目录>",
+ "tex_sources": {
+  "pl\\<prefix>\\": "<贴图文件夹，里面是 <名字>.tex>",
+  "pl\\<prefix>\\rcp_": "<可选：配方贴图文件夹>"
+ },
+ "slinger_nativePC": "<p8_make_hidden_slinger.py 的输出 nativePC，或 show>",
+ "readme": "<中文 README-说明.txt>",
+ "stage": "<新的暂存目录，不能已存在>",
+ "zip": "<输出 zip，不能已存在>"
+}

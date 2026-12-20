@@ -1,0 +1,10 @@
+{
+ "_comment": "复制到你的工作目录，改名 kkport.json 并填写。所有路径都可以用环境变量覆盖（见 scripts/tools/kkport_env.py）。",
+ "workspace": "<工作目录，例如 E:/MHW-KK-Work>",
+ "blender45": "<Blender 4.5.x 可执行文件，已装 MHW Model Editor>",
+ "blender52": "<Blender 5.2.x 可执行文件，已装 KKBP>",
+ "mhw_plugin_dir": "<可选：.../addons/MHW_Model_Editor，留空则自动查找>",
+ "mhw_chunk_dir": "<.../Monster Hunter World/chunk>",
+ "mhwnochunk_dir": "<MHWNoChunk.exe 所在文件夹>",
+ "font": "<可选：带中文字形的字体文件，用于预览图标题>"
+}

@@ -1,0 +1,47 @@
+{
+ "_comment": "p6_patch_mrl3_look.py 用。把 alice 换成你的 prefix；数值是实机确认过的推荐值（见 references/03）。",
+ "folder": [
+  "pl\\alice\\",
+  "pl\\alice\\"
+ ],
+ "emissive_suffix": "_dark",
+ "emissive_skip": [
+  "alice_eyes"
+ ],
+ "default": {
+  "Metalic": 0.0,
+  "Translucency": 0.0,
+  "Specular": 1.0,
+  "AnimEmitSpeed": 0.0,
+  "AnimEmitMin": 1.0,
+  "BaseMapFactor": 0.6,
+  "EmissiveMapFactor": 1.2,
+  "Roughness": 1.0
+ },
+ "by_texture": {
+  "alice_skin": {
+   "BaseMapFactor": 1.0,
+   "EmissiveMapFactor": 0.5,
+   "Translucency": 0.0,
+   "Roughness": 1.0
+  },
+  "alice_face": {
+   "BaseMapFactor": 1.0,
+   "EmissiveMapFactor": 0.5,
+   "Translucency": 0.0,
+   "Roughness": 1.0
+  },
+  "alice_hair_a": {
+   "Roughness": 0.5
+  },
+  "alice_panst": {
+   "Roughness": 0.35
+  },
+  "alice_eyes": {
+   "Roughness": 0.3,
+   "Translucency": 0.0,
+   "BaseMapFactor": 0.5,
+   "EmissiveMapFactor": 1.5
+  }
+ }
+}

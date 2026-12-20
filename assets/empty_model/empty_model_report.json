@@ -1,0 +1,185 @@
+{
+ "inputs": [
+  "pl/f_equip/pl001_0000/body/mod/f_body001_0000.mod3",
+  "pl/f_equip/pl001_0000/helm/mod/f_helm001_0000.mod3",
+  "pl/f_equip/pl001_0000/arm/mod/f_arm001_0000.mod3",
+  "pl/f_equip/pl001_0000/wst/mod/f_wst001_0000.mod3",
+  "pl/f_equip/pl001_0000/leg/mod/f_leg001_0000.mod3",
+  "pl/f_equip/pl002_0000/body/mod/f_body002_0000.mod3",
+  "pl/f_equip/pl002_0000/helm/mod/f_helm002_0000.mod3",
+  "pl/f_equip/pl002_0000/arm/mod/f_arm002_0000.mod3",
+  "pl/f_equip/pl002_0000/wst/mod/f_wst002_0000.mod3",
+  "pl/f_equip/pl002_0000/leg/mod/f_leg002_0000.mod3",
+  "pl/f_equip/pl003_0000/body/mod/f_body003_0000.mod3",
+  "pl/f_equip/pl003_0000/helm/mod/f_helm003_0000.mod3",
+  "pl/f_equip/pl003_0000/arm/mod/f_arm003_0000.mod3",
+  "pl/f_equip/pl003_0000/wst/mod/f_wst003_0000.mod3",
+  "pl/f_equip/pl003_0000/leg/mod/f_leg003_0000.mod3"
+ ],
+ "bones": 89,
+ "bone_ids": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49,
+  50,
+  51,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  62,
+  63,
+  64,
+  65,
+  66,
+  67,
+  68,
+  69,
+  70,
+  71,
+  72,
+  73,
+  74,
+  75,
+  76,
+  77,
+  80,
+  81,
+  82,
+  83,
+  84,
+  85,
+  100,
+  101,
+  102,
+  103,
+  104,
+  247,
+  248,
+  249,
+  250,
+  251,
+  252,
+  253,
+  254
+ ],
+ "removed_from_body001": [],
+ "added": {
+  "MhBone_100": "f_wst001_0000.mod3"
+ },
+ "parts": {
+  "helm": {
+   "mod3_size": 15316,
+   "bones": 91,
+   "dummy_bones": [
+    456,
+    457
+   ],
+   "verts": 3,
+   "readback_bones": 91,
+   "readback_verts": 3
+  },
+  "body": {
+   "mod3_size": 15316,
+   "bones": 91,
+   "dummy_bones": [
+    458,
+    459
+   ],
+   "verts": 3,
+   "readback_bones": 91,
+   "readback_verts": 3
+  },
+  "arm": {
+   "mod3_size": 15316,
+   "bones": 91,
+   "dummy_bones": [
+    450,
+    451
+   ],
+   "verts": 3,
+   "readback_bones": 91,
+   "readback_verts": 3
+  },
+  "wst": {
+   "mod3_size": 15316,
+   "bones": 91,
+   "dummy_bones": [
+    452,
+    453
+   ],
+   "verts": 3,
+   "readback_bones": 91,
+   "readback_verts": 3
+  },
+  "leg": {
+   "mod3_size": 15316,
+   "bones": 91,
+   "dummy_bones": [
+    454,
+    455
+   ],
+   "verts": 3,
+   "readback_bones": 91,
+   "readback_verts": 3
+  }
+ },
+ "material": "Ch_Pl_Standard_Mt__25",
+ "arm_segments_mm": {
+  "L": [
+   136.5,
+   275.0,
+   260.0
+  ],
+  "R": [
+   136.5,
+   275.0,
+   260.0
+  ]
+ }
+}

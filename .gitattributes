@@ -1,0 +1,12 @@
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.mod3 binary
+*.mrl3 binary
+*.ctc binary
+*.ccl binary
+*.evhl binary
+*.evbd binary
+*.evam binary
+*.tex binary
+*.png binary
+*.zip binary

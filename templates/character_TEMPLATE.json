@@ -1,0 +1,60 @@
+{
+ "_comment": "每个角色一份。kk_name 是 KKBP 图集材质名里的角色全名；atlases 的键用 {C} 代替角色名。图集名从阶段 1 报告或 FBX 读。",
+ "kk_name": "<角色全名，例如 Alice アリス>",
+ "prefix": "<小写英文短名，例如 alice>",
+ "atlases": {
+  "Body {C} 1 Atlas": {
+   "short": "face",
+   "size": 4096
+  },
+  "Body {C} 3 Atlas Blended": {
+   "short": "eyes",
+   "size": 4096
+  },
+  "Body {C} 2 Atlas": {
+   "short": "skin",
+   "size": 2048
+  },
+  "Outfit 00 {C} 1 Atlas": {
+   "short": "cloth_a",
+   "size": 2048
+  },
+  "Outfit 00 {C} 2 Atlas": {
+   "short": "hair_a",
+   "size": 4096
+  },
+  "Outfit 00 {C} 3 Atlas Blended": {
+   "short": "panst",
+   "size": 2048,
+   "alpha_cut": 127
+  }
+ },
+ "drop": [
+  "Body {C} 3 Atlas"
+ ],
+ "skin": "skin",
+ "face": "face",
+ "eyes": "eyes",
+ "panst": "panst",
+ "kk_chains": {
+  "_comment": "只在 p4_build_physics.py 里用；按 p4_inspect_kk_chains.py 的输出填写，{sx}=L/R，{suf}=左''右'_2'，{{:03d}}=001…",
+  "twintail": "{sx}_<双马尾骨名>.{{:03d}}",
+  "ribbon": "{sx}_<发带骨名>.{{:03d}}",
+  "band": "{sx}_<胸前飘带骨名>.{{:03d}}{suf}"
+ },
+ "geom_meshes": {
+  "_comment": "只在 p4_build_physics.py 的几何链里用；值是材质短名列表，用 p4_probe_geom.py 确认。一块布分在几个网格里就全部列出",
+  "coattail": [
+   "<短名>"
+  ],
+  "cord": [
+   "<短名>"
+  ],
+  "apron": [
+   "<短名>"
+  ],
+  "backribbon": [
+   "<短名>"
+  ]
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "_comment": "od_material_recipe.py 用。材质名必须是 mrl3 里的名字。fabric_detail/sequin 需要配方贴图：先运行 fetch_recipe_textures.py（下载前必须问用户）。",
+ "target": "<阶段 1a 之后的 mrl3>",
+ "texdir": "pl\\alice\\",
+ "recipe_tex_dir": "<fetch_recipe_textures.py 输出的 tex 文件夹>",
+ "materials": {
+  "alice_cloth_a": {
+   "recipe": "fabric_detail",
+   "normal": "satin",
+   "tiling": 3.5,
+   "roughness": 1.0
+  },
+  "alice_buckle": {
+   "recipe": "metal",
+   "roughness": 0.25
+  }
+ }
+}
